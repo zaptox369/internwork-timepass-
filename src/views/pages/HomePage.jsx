@@ -32,6 +32,7 @@ export default function HomePage() {
             alt={`${brandName} campaign editorial`}
             lazy={false}
             hoverZoom={false}
+            grayscale
             className="w-full h-full object-cover object-[38%_center] md:object-center"
           />
         </div>

@@ -6,6 +6,7 @@ export default function ProductImage({
   className = '',
   lazy = true,
   hoverZoom = true,
+  grayscale = false,
 }) {
   const [failed, setFailed] = useState(false);
 
@@ -32,9 +33,9 @@ export default function ProductImage({
       alt={alt}
       loading={lazy ? 'lazy' : 'eager'}
       onError={() => setFailed(true)}
-      className={`w-full h-full object-cover brutal-img ${
-        hoverZoom ? 'group-hover:scale-105' : ''
-      } ${className}`}
+      className={`w-full h-full object-cover transition-transform duration-300 ease-brutal ${
+        grayscale ? 'brutal-img' : 'contrast-[1.06]'
+      } ${hoverZoom ? 'group-hover:scale-105' : ''} ${className}`}
     />
   );
 }
