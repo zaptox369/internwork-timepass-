@@ -1,0 +1,122 @@
+[
+  {
+    "id": "s04-001",
+    "name": "MONOLITH TRENCH COAT",
+    "price": 480,
+    "category": "Outerwear",
+    "rating": 4.9,
+    "description": "Heavyweight bonded cotton trench cut in an architectural A-line silhouette. Storm flap closure, concealed placket, and reinforced shoulder yoke.",
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b"
+  },
+  {
+    "id": "s04-002",
+    "name": "BRUTALIST LEATHER MOTO",
+    "price": 620,
+    "category": "Outerwear",
+    "rating": 4.8,
+    "description": "Full-grain matte calfskin jacket with boxy drop shoulders, industrial two-way metal zip, and raw-edge hem detailing.",
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5"
+  },
+  {
+    "id": "s04-003",
+    "name": "CONCRETE FIELD JACKET",
+    "price": 340,
+    "category": "Outerwear",
+    "rating": 4.7,
+    "description": "Weather-resistant technical nylon shell with four gusseted utility pockets, matte snap hardware, and internal cinch waist.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea"
+  },
+  {
+    "id": "s04-004",
+    "name": "ARCHIVE HEAVYWEIGHT TEE",
+    "price": 95,
+    "category": "Tops",
+    "rating": 4.8,
+    "description": "320gsm combed cotton jersey cut with an oversized boxy drape, thick ribbed mock-collar, and pigment-dyed finish.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+  },
+  {
+    "id": "s04-005",
+    "name": "STRUCTURAL RIB KNIT",
+    "price": 210,
+    "category": "Tops",
+    "rating": 4.6,
+    "description": "Dense 5-gauge merino wool blend sweater featuring exposed reverse seams, elongated cuffs, and geometric knit paneling.",
+    "sizes": ["S", "M", "L"],
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27"
+  },
+  {
+    "id": "s04-006",
+    "name": "RAW HEM LONGSLEEVE",
+    "price": 125,
+    "category": "Tops",
+    "rating": 4.7,
+    "description": "Slub-texture organic cotton longsleeve with double-layered cuffs, distressed tonal print on back yoke, and boxy torso.",
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a"
+  },
+  {
+    "id": "s04-007",
+    "name": "SELVEDGE WIDE DENIM",
+    "price": 260,
+    "category": "Bottoms",
+    "rating": 4.9,
+    "description": "14oz Japanese raw selvedge denim tailored in a straight wide-leg block with deep coin pocket and reinforced bar-tack stitching.",
+    "sizes": ["28", "30", "32", "34", "36"],
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d"
+  },
+  {
+    "id": "s04-008",
+    "name": "ARCHITECT PLEATED TROUSER",
+    "price": 290,
+    "category": "Bottoms",
+    "rating": 4.8,
+    "description": "Cold-wool suiting trousers with double front pleats, extended waist tab, and razor-sharp pressed center crease.",
+    "sizes": ["28", "30", "32", "34", "36"],
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80"
+  },
+  {
+    "id": "s04-009",
+    "name": "MODULAR CARGO PANT",
+    "price": 245,
+    "category": "Bottoms",
+    "rating": 4.6,
+    "description": "Ripstop cotton-nylon blend cargos featuring articulated knee darts, bellows thigh pockets, and adjustable drawcord hems.",
+    "sizes": ["S", "M", "L", "XL"],
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1"
+  },
+  {
+    "id": "s04-010",
+    "name": "CHRONOGRAPH FIELD WATCH",
+    "price": 390,
+    "category": "Accessories",
+    "rating": 4.9,
+    "description": "Brushed 316L stainless steel case with minimalist sterile dial, sapphire crystal glass, and ballistic nylon strap.",
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+  },
+  {
+    "id": "s04-011",
+    "name": "BALLISTIC COMMUTER PACK",
+    "price": 275,
+    "category": "Accessories",
+    "rating": 4.7,
+    "description": "1680D Cordura backpack with weatherproof taped zippers, matte anodized aluminum buckles, and padded 16-inch laptop sleeve.",
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62"
+  },
+  {
+    "id": "s04-012",
+    "name": "ACETATE SHIELD FRAMES",
+    "price": 185,
+    "category": "Accessories",
+    "rating": 4.8,
+    "description": "Hand-finished 8mm Mazzucchelli acetate sunglasses with flat CR-39 dark lenses and exposed five-barrel steel hinges.",
+    "sizes": ["ONE SIZE"],
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083"
+  }
+]
